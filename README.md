@@ -21,7 +21,7 @@ HuaCBT is a computer-based testing (CBT) web application that provides a streaml
 
 ## Installation
 
-Requires [Bun](https://bun.sh), PostgreSQL and a running [TekSso](../teksso) instance with this app registered (redirect URI `http://localhost:4000/auth/callback`).
+Requires [Bun](https://bun.sh), PostgreSQL and a running [TekSso](https://github.com/voidkle/teksso-frontend) instance with this app registered (redirect URI `http://localhost:4000/auth/callback`).
 
 ```bash
 bun install
